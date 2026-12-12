@@ -1,6 +1,6 @@
 # Doctoral Terminal — Clinical Command Deck
 
-> **2nd Prize — SparkX, IIT Bombay Techfest 2024**  
+> **2nd Prize — SparkX, IIT Bombay Techfest 2025**  
 > India's largest national AI competition · Backed by MeitY, Digital India & INDIAai · 10,000+ students · 20+ cities
 
 *Solo build · December 2024 *
@@ -87,7 +87,7 @@ Python · Flask · GPT-4o · Gemini 2.0 Flash · Mistral Large · Llama 3.1 (Gro
 
 ## Recognition
 
-**2nd Prize · SparkX · IIT Bombay Techfest · December 2024**  
+**2nd Prize · SparkX · IIT Bombay Techfest · December 2025**  
 Organised by IIT Bombay · IIIT Allahabad · STEMLearn.AI  
 Backed by MeitY · Digital India · INDIAai  
 10,000+ students · 20+ cities · 100+ finalists
