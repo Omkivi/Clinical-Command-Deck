@@ -3,7 +3,7 @@
 > **2nd Prize — SparkX, IIT Bombay Techfest 2024**  
 > India's largest national AI competition · Backed by MeitY, Digital India & INDIAai · 10,000+ students · 20+ cities
 
-*Solo build · December 2024 · Zero budget*
+*Solo build · December 2024 *
 
 ---
 
